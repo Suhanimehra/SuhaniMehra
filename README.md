@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/Suhanimehra"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mehrasuhani.sm88@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile+Views&color=00D9FF&style=for-the-badge" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Suhanimehra&label=Profile+Views&color=00D9FF&style=for-the-badge" alt="Profile views"/>
 </p>
 
 <img src="assets/binary-divider.svg" width="100%" alt=""/>
@@ -23,7 +23,7 @@ class Developer:
     name       = "Suhani Mehra"
     roles      = ["Full-Stack Developer", "AI/ML Engineer"]
     stack      = ["React", "Next.js", "Node.js", "Python", "PyTorch", "TensorFlow"]
-    focus      = "Intelligent, production-ready web applications"
+    focus      = "LLM applications, RAG systems, and production-ready AI products"
     currently  = "Integrating AI models into scalable full-stack systems"
     philosophy = "Combine creativity, code and intelligence to build what's next."
 
@@ -38,6 +38,18 @@ me = Developer()
 - 🚀 **Always shipping**: turning ideas into useful, polished digital experiences.
 
 <img src="assets/binary-divider.svg" width="100%" alt=""/>
+
+## 🚀 Featured Project
+
+### [Intelligent Document Assistant — Advanced Hybrid RAG](https://github.com/Suhanimehra/rag_assistant)
+A production-style document Q&A system built with **Python, FastAPI, PostgreSQL/pgvector, Gemini embeddings, and Groq**.
+
+- Hybrid retrieval: cosine vector search + PostgreSQL full-text search, **BM25 + reciprocal rank fusion**, optional cross-encoder reranking
+- Cited answers with persisted source excerpts and page references, plus insufficient-evidence responses instead of unsupported answers
+- Streaming answers (SSE), role-based access, durable ingestion jobs with retries, Docker Compose
+- Automated test suite and a **retrieval evaluation harness** for comparing dense vs hybrid vs hybrid+reranker retrieval
+
+Currently pursuing the PG Certificate Programme in Artificial Intelligence (PGCP-AI) at C-DAC, Bengaluru, and looking for Data Analyst / AI-ML / Generative AI roles in Bengaluru.
 
 ## 🛠️ Tech Stack
 
